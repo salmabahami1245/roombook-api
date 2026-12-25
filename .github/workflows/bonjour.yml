@@ -1,0 +1,12 @@
+name: Bonjour
+on: workflow_dispatch
+jobs:
+  bonjour:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          echo "Bonjour $GITHUB_ACTOR sur $GITHUB_REF"
+          ls
+          java -version
+          mvn -version
